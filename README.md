@@ -1,0 +1,1 @@
+Consumes JSON lines of merged git branches from tmux pane helpers in line-buffered mode and emits pruned branch records as TSV.
