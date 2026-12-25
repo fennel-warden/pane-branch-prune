@@ -1,0 +1,8 @@
+# pane-branch-prune (fennel-warden) local ignores
+*.tar.gz
+.env
+*.swp
+.env.*.local
+tmp/
+.direnv/
+dist/
